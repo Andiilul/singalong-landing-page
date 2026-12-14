@@ -5,9 +5,8 @@ export function About() {
     <section
       id="about"
       aria-labelledby="about-title"
-      className="relative isolate flex scroll-mt-6 flex-col gap-7 overflow-hidden rounded-2xl border border-border bg-linear-to-br from-surface to-card p-6 sm:p-9 lg:flex-row lg:items-start lg:gap-9 lg:p-10"
+      className="flex scroll-mt-6 flex-col gap-7 rounded-2xl border border-border bg-card p-6 sm:p-9 lg:flex-row lg:items-start lg:gap-9 lg:p-10"
     >
-      <div aria-hidden="true" className="pointer-events-none absolute -top-20 -right-16 -z-10 size-64 rounded-full bg-accent/10 blur-3xl" />
       <div aria-hidden="true" className="flex size-14 shrink-0 items-center justify-center rounded-2xl border border-accent/20 bg-accent/10 text-accent sm:size-16 [&_svg]:size-8">
         <Icon name="spotify" />
       </div>

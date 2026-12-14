@@ -32,7 +32,7 @@ export function Features() {
 			<div className="flex flex-col items-stretch gap-4 lg:flex-row lg:gap-6">
 				{features.map(({ icon, title, description }) => (
 					<article
-						className="flex min-w-0 flex-1 items-start gap-6 rounded-xl border border-border bg-linear-to-br from-surface to-card p-6 lg:gap-4 lg:px-4.5 xl:gap-6 xl:px-6 xl:py-7 [&>svg]:size-10 [&>svg]:text-accent lg:[&>svg]:size-8 xl:[&>svg]:size-11"
+						className="flex min-w-0 flex-1 items-start gap-6 rounded-xl border border-border bg-card p-6 lg:gap-4 lg:px-4.5 xl:gap-6 xl:px-6 xl:py-7 [&>svg]:size-10 [&>svg]:text-accent lg:[&>svg]:size-8 xl:[&>svg]:size-11"
 						key={title}
 					>
 						<Icon name={icon} />
