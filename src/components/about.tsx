@@ -21,7 +21,7 @@ export function About() {
       <p className="max-w-3xl text-base leading-relaxed text-secondary sm:text-lg">
         SingAlong is a lightweight-feeling desktop companion that brings
         synchronized Spotify lyrics above your apps and games. Built for those
-        moments when you want to sing along without switching windows—or
+        moments when you want to sing along without switching windows - or
         memorizing every line.
       </p>
       <div className="flex flex-wrap items-center gap-2.5 pt-2">

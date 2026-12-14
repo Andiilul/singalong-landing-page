@@ -65,7 +65,7 @@ export function Hero() {
 					<p className="text-sm text-secondary">Windows 10+ · Free to use</p>
 				</div>
 			</div>
-			
+
 			<div
 				className="relative flex aspect-[1.15] w-full min-w-0 flex-col justify-between overflow-hidden rounded-xl border-2 border-accent bg-card p-2.5 text-[#f5f1ff] sm:aspect-[1.64] sm:p-4 lg:w-auto lg:flex-[1_1_54%]"
 				aria-label="Interactive lyric overlay demo with landscape placeholder"
@@ -87,61 +87,61 @@ export function Hero() {
 					Overlay preview
 				</div>
 				<div className="relative flex flex-col items-center gap-3 rounded-xl bg-[#100e19]/80 p-3 text-center backdrop-blur-md sm:px-5 sm:py-4">
-  <div className="flex w-full flex-col gap-1" aria-live="polite">
-    <p className="text-[11px] text-[#ded7eb]">Your favorite song</p>
+					<div className="flex w-full flex-col gap-1" aria-live="polite">
+						<p className="text-[11px] text-[#ded7eb]">Your favorite song</p>
 
-    <h2 className="text-lg leading-tight font-bold tracking-tight sm:text-2xl">
-      {demoLyrics[line]}
-    </h2>
+						<h2 className="text-lg leading-tight font-bold tracking-tight sm:text-2xl">
+							{demoLyrics[line]}
+						</h2>
 
-    <p className="text-sm text-[#ded7eb]">
-      {demoLyrics[(line + 1) % demoLyrics.length]}
-    </p>
-  </div>
+						<p className="text-sm text-[#ded7eb]">
+							{demoLyrics[(line + 1) % demoLyrics.length]}
+						</p>
+					</div>
 
-  <input
-    className="h-1.5 w-full min-w-0 cursor-pointer appearance-none rounded-lg accent-accent [&::-webkit-slider-thumb]:size-2.5 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-accent [&::-moz-range-thumb]:size-2.5 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-accent"
-    type="range"
-    min="0"
-    max="100"
-    value={progress}
-    onChange={(event) => setProgress(Number(event.target.value))}
-    aria-label="Demo playback position"
-    style={{
-      background: `linear-gradient(to right, var(--accent) ${progress}%, rgb(255 255 255 / 25%) ${progress}%)`,
-    }}
-  />
+					<input
+						className="h-1.5 w-full min-w-0 cursor-pointer appearance-none rounded-lg accent-accent [&::-webkit-slider-thumb]:size-2.5 [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-accent [&::-moz-range-thumb]:size-2.5 [&::-moz-range-thumb]:rounded-full [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-accent"
+						type="range"
+						min="0"
+						max="100"
+						value={progress}
+						onChange={(event) => setProgress(Number(event.target.value))}
+						aria-label="Demo playback position"
+						style={{
+							background: `linear-gradient(to right, var(--accent) ${progress}%, rgb(255 255 255 / 25%) ${progress}%)`,
+						}}
+					/>
 
-  <div className="flex items-center justify-center gap-4">
-    <button
-      className="flex min-h-9 min-w-7 cursor-pointer items-center justify-center border-0 bg-transparent px-1 py-2 text-inherit hover:text-[#bba6ff] [&_svg]:size-4.5"
-      type="button"
-      aria-label="Previous demo lyric"
-      onClick={() => changeLine(-1)}
-    >
-      <Icon name="previous" />
-    </button>
+					<div className="flex items-center justify-center gap-4">
+						<button
+							className="flex min-h-9 min-w-7 cursor-pointer items-center justify-center border-0 bg-transparent px-1 py-2 text-inherit hover:text-[#bba6ff] [&_svg]:size-4.5"
+							type="button"
+							aria-label="Previous demo lyric"
+							onClick={() => changeLine(-1)}
+						>
+							<Icon name="previous" />
+						</button>
 
-    <button
-      className="flex min-h-9 min-w-7 cursor-pointer items-center justify-center border-0 bg-transparent px-1 py-2 text-inherit hover:text-[#bba6ff] [&_svg]:size-4.5"
-      type="button"
-      aria-label={playing ? "Pause demo" : "Play demo"}
-      aria-pressed={playing}
-      onClick={() => setPlaying((current) => !current)}
-    >
-      <Icon name={playing ? "pause" : "play"} />
-    </button>
+						<button
+							className="flex min-h-9 min-w-7 cursor-pointer items-center justify-center border-0 bg-transparent px-1 py-2 text-inherit hover:text-[#bba6ff] [&_svg]:size-4.5"
+							type="button"
+							aria-label={playing ? "Pause demo" : "Play demo"}
+							aria-pressed={playing}
+							onClick={() => setPlaying((current) => !current)}
+						>
+							<Icon name={playing ? "pause" : "play"} />
+						</button>
 
-    <button
-      className="flex min-h-9 min-w-7 cursor-pointer items-center justify-center border-0 bg-transparent px-1 py-2 text-inherit hover:text-[#bba6ff] [&_svg]:size-4.5"
-      type="button"
-      aria-label="Next demo lyric"
-      onClick={() => changeLine(1)}
-    >
-      <Icon name="next" />
-    </button>
-  </div>
-</div>
+						<button
+							className="flex min-h-9 min-w-7 cursor-pointer items-center justify-center border-0 bg-transparent px-1 py-2 text-inherit hover:text-[#bba6ff] [&_svg]:size-4.5"
+							type="button"
+							aria-label="Next demo lyric"
+							onClick={() => changeLine(1)}
+						>
+							<Icon name="next" />
+						</button>
+					</div>
+				</div>
 			</div>
 		</section>
 	);
